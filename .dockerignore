@@ -1,0 +1,11 @@
+build/
+.gradle/
+.git/
+.gitignore
+.idea/
+.aiforopenide/
+*.iml
+*.md
+manifests/
+monitoring/
+scripts/
